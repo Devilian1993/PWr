@@ -1,0 +1,15 @@
+/home/maks/PWr/Semestr_5/NET/L7/L7/bin/Debug/net10.0/L7
+/home/maks/PWr/Semestr_5/NET/L7/L7/bin/Debug/net10.0/L7.deps.json
+/home/maks/PWr/Semestr_5/NET/L7/L7/bin/Debug/net10.0/L7.runtimeconfig.json
+/home/maks/PWr/Semestr_5/NET/L7/L7/bin/Debug/net10.0/L7.dll
+/home/maks/PWr/Semestr_5/NET/L7/L7/bin/Debug/net10.0/L7.pdb
+/home/maks/PWr/Semestr_5/NET/L7/L7/obj/Debug/net10.0/L7.GeneratedMSBuildEditorConfig.editorconfig
+/home/maks/PWr/Semestr_5/NET/L7/L7/obj/Debug/net10.0/L7.AssemblyInfoInputs.cache
+/home/maks/PWr/Semestr_5/NET/L7/L7/obj/Debug/net10.0/L7.AssemblyInfo.cs
+/home/maks/PWr/Semestr_5/NET/L7/L7/obj/Debug/net10.0/L7.csproj.CoreCompileInputs.cache
+/home/maks/PWr/Semestr_5/NET/L7/L7/obj/Debug/net10.0/L7.sourcelink.json
+/home/maks/PWr/Semestr_5/NET/L7/L7/obj/Debug/net10.0/L7.dll
+/home/maks/PWr/Semestr_5/NET/L7/L7/obj/Debug/net10.0/refint/L7.dll
+/home/maks/PWr/Semestr_5/NET/L7/L7/obj/Debug/net10.0/L7.pdb
+/home/maks/PWr/Semestr_5/NET/L7/L7/obj/Debug/net10.0/L7.genruntimeconfig.cache
+/home/maks/PWr/Semestr_5/NET/L7/L7/obj/Debug/net10.0/ref/L7.dll

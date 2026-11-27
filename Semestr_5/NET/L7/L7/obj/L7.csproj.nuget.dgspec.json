@@ -1,0 +1,69 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/maks/PWr/Semestr_5/NET/L7/L7/L7.csproj": {}
+  },
+  "projects": {
+    "/home/maks/PWr/Semestr_5/NET/L7/L7/L7.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/maks/PWr/Semestr_5/NET/L7/L7/L7.csproj",
+        "projectName": "L7",
+        "projectPath": "/home/maks/PWr/Semestr_5/NET/L7/L7/L7.csproj",
+        "packagesPath": "/home/maks/.nuget/packages/",
+        "outputPath": "/home/maks/PWr/Semestr_5/NET/L7/L7/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/maks/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net10.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net10.0": {
+            "framework": "net10.0",
+            "targetAlias": "net10.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "net10.0": {
+          "framework": "net10.0",
+          "targetAlias": "net10.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/home/maks/.dotnet/sdk/10.0.404/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
